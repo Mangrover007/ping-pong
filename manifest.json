@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Borderify",
+  "version": "1.0",
+  "description": "idk wtf it does",
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*/*"],
+      "js": ["source.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
